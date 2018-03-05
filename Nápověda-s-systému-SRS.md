@@ -1,0 +1,1 @@
+https://napoveda.skaut.cz/srs
